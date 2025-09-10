@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Tareas</h1>
+
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Descripción de la tarea" required />
+      <select id="status-select">
+        <option value="por hacer">Por hacer</option>
+        <option value="en proceso">En proceso</option>
+        <option value="completadas">Completadas</option>
+      </select>
+      <textarea id="comment-input" placeholder="Comentario (opcional)"></textarea>
+      <button type="submit">Agregar tarea</button>
+    </form>
+
+    <div id="feedback" class="feedback"></div>
+
+    <div class="task-section">
+      <h2>Por hacer</h2>
+      <div id="todo-tasks" class="task-list"></div>
+    </div>
+
+    <div class="task-section">
+      <h2>En proceso</h2>
+      <div id="inprogress-tasks" class="task-list"></div>
+    </div>
+
+    <div class="task-section">
+      <h2>Completadas</h2>
+      <div id="done-tasks" class="task-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

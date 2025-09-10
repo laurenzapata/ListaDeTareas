@@ -1,0 +1,134 @@
+/* Paleta suave y diseño armonioso */
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #fef9f4;
+  margin: 0;
+  padding: 20px;
+  color: #4a4a4a;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #fffaf7;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0e6dc;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #d88c9a;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+input, select, textarea, button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #e0d4c3;
+  font-family: inherit;
+  background-color: #fff;
+  transition: border 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #d88c9a;
+  outline: none;
+}
+
+button {
+  background-color: #d88c9a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #c17385;
+}
+
+.task-section {
+  margin-top: 40px;
+}
+
+.task-section h2 {
+  font-size: 1.4rem;
+  color: #a26769;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e8dcd0;
+  padding-bottom: 6px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.task {
+  background: #fff;
+  border-left: 6px solid #e0d4c3;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+.task:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #5c5c5c;
+}
+
+.comment {
+  margin: 10px 0;
+  font-style: italic;
+  color: #7a7a7a;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.task-actions button {
+  background: #f3e9e2;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #5a5a5a;
+  transition: background 0.2s ease;
+}
+
+.task-actions button:hover {
+  background: #e6d6cc;
+}
+
+.feedback {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: #e6f4ea;
+  color: #3c763d;
+  border-radius: 10px;
+  border: 1px solid #cde3d3;
+  font-weight: 500;
+  display: none;
+}
